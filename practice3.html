@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="veiwport" content="width=device-width, intial-scale=1.0">
+        <title>HTML FROM BASIC TO ADVANCED</title>
+        <style>
+            body{font-family: Arial, Helvetica, sans-serif;margin: 40px;background: #f9f9f9;} 
+            header, footer{background: #222;color: whitesmoke; padding:12px; margin: 12px; text-align: center;}
+        </style>
+    </head>
+    <body>
+        <!===1. heading paragraph link image and list===>
+        <header>
+            <h1>MY FRIST WEBPAGE</h1>
+            <nav>
+            <a href="#about">about</a>
+            <a href="#skills">skill</a> 
+            <a href="#contact">contact</a>
+        <section id="about">
+            <h2>ABOUT ME</h2>
+            <h3>HI EVERYONE!!</h3>
+            <P>THIS IS YOUR HOST AND FRIEND, <B><I>SHUBHAM SINGH.</I></B>I HAVE BEEN LEARNING HTML SINCE 4 YEARS IN OUR SCHOOL AND COLLEGES AS PART OF<B>COMPUTER ENGINEERING.</B></P>
+            <P> I WILL HELP YOU TO LEARN HTML WITH THIS CODE.</P>
+            <B>BOLD</B><P>USE BY B TAB.</P>
+            <I>ITALIC</I><P>USE BY I TAB </P>
+            <U>UNDERLINE</U><P>USE BY U TAB</P>
+            <P> THE SCREEN SHORT OF THE CODE IS SHOWN BELOW </P>
+            <IMG src="http://via.placeholder.com/150" alt="my picture"width="150">
+                <h3>MY HOBBIES:</h3>
+                <ul align="center">
+                    <li ALIGN="CENTER">PLAYING BADMINTOR</li>
+                    <li ALIGN=" CENTER ">CODING</li>
+                    <li ALIGN= "CENTER">CYCLING</li>
+                </ul>
+                <H3>TOP THREE GOALS:</H3>
+                <OL align="center">
+                    <LI ALIGN="CENTER">LEARN HTML</LI>
+                    <LI ALIGN="CENTER">LEARN JAVASCRIPT</LI>
+                    <LI ALIGN ="CENTER">LEARN CODING IN EVERY LANGUAGE</LI>
+                </OL>
+            </section>
+        <header id="skills">
+            <p>NOW, WE ARE GOING TO STUDY THE INTERMEDIATE MODE OF HTML.<BR>
+                IT CONTAINS THE FOLLOWING THINGS :- 
+                <OL>
+                    <LI>TABLES</LI>
+                    <LI>FORMS</LI>
+                </OL>
+                NOW WE WOULD SEE.....IN FORM OF EXPLAINTION
+            </p>
+            <H2>MY SKILL TABLE</H2>
+            <TABLE align="CENTER" BORDER="1px solid white"><thead></thead>
+                <TR><TH>SKILLS</TH>
+                    <TH>LEVEL</TH></TR>
+                </thead>
+                <tbody>
+                    <TR><TD>HTML</TD><TD>ADVANCED</TD></TR>
+                    <TR><TD>CSS</TD><TD>BASIC</TD></TR>
+                    <TR><TD>JAVASCRIPT</TD><TD>INTERMEDIATE</TD></TR>
+                </tbody>
+            </TABLE>
+        </section>
+        <section id="contact">
+            <h2>contact of the viewer seeing the link (as it your wish)</h2>
+            <form>
+                <label for="name">name</label><br>
+                <input type="text" id="name" placeholder="write your name"required><br><br>
+                <label for="email">Email:</label><br>
+                <input type="email" id="email"
+                placeholder="email@gmail.com" required><br><br>
+                 <label>Gender:</label><br>
+      <input type="radio" name="gender"> Male
+      <input type="radio" name="gender"> Female<br><br>
+
+      <label>Skills:</label><br>
+      <input type="checkbox"> HTML
+      <input type="checkbox"> CSS
+      <input type="checkbox"> JS<br><br>
+
+      <label for="city">City:</label><br>
+      <select id="city">
+        <option>Mumbai</option>
+        <option>Delhi</option>
+        <option>Pune</option>
+        <option>other</option>
+      </select><br><br>
+
+      <label for="msg">Message:</label><br>
+      <textarea id="msg" rows="3" placeholder="write your feedback..."></textarea><br><br>
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+            </form>
+        </section>
+    </body>
+</html>
